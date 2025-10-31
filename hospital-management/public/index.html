@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hospital Management — Patients</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container">
+      <h1>HealHub <span class="muted">Hospital</span></h1>
+      <nav>
+        <button id="refreshBtn" class="btn ghost">Refresh</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card form-card">
+      <h2>Add Patient</h2>
+      <form id="addForm" autocomplete="off">
+        <div class="grid">
+          <input name="name" placeholder="Full name" required />
+          <input name="age" type="number" placeholder="Age" min="0" />
+          <select name="gender">
+            <option value="">Gender</option>
+            <option>Male</option>
+            <option>Female</option>
+            <option>Other</option>
+          </select>
+          <input name="phone" placeholder="Phone" />
+          <input name="ailment" placeholder="Ailment / Notes" />
+        </div>
+        <div class="form-actions">
+          <button class="btn primary" type="submit">Add Patient</button>
+          <button id="clearBtn" type="button" class="btn ghost">Clear</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="card list-card">
+      <div class="list-header">
+        <h2>Patients</h2>
+        <p class="muted" id="countText">—</p>
+      </div>
+      <div class="table-wrap">
+        <table id="patientsTable" class="patients-table">
+          <thead>
+            <tr>
+              <th>Name</th><th>Age</th><th>Gender</th><th>Phone</th><th>Ailment</th><th>Added</th><th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="patientsBody">
+            <!-- rows -->
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <small>Built with ❤️ • Demo hospital management UI</small>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
